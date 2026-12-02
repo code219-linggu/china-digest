@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>한국 이슈 다이제스트 · 2026-12-02</title>
+<style>
+:root{
+    --ink:#1a1d24; --sub:#5a6172; --line:#e5e8ee; --bg:#f7f8fa; --card:#ffffff;
+    --accent:#1f4e8c; --accent-soft:#eef4fb; --up:#c0392b; --down:#1a6fb5;
+    --tag-bg:#eef1f6; --tag-ink:#4a5468;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',-apple-system,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+  header{position:relative;padding:28px 0 20px;border-bottom:3px solid var(--ink);margin-bottom:24px}
+  .brand{font-size:13px;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:6px}
+  h1{font-size:26px;font-weight:800;letter-spacing:-0.5px}
+  .meta{color:var(--sub);font-size:13px;margin-top:8px}
+  .lang-btn{position:absolute;top:28px;right:0;background:var(--card);border:1px solid var(--line);
+    border-radius:20px;padding:4px 14px;font-size:13px;font-weight:700;color:var(--accent);cursor:pointer}
+  .lang-btn:hover{background:var(--accent-soft)}
+  h2{font-size:15px;font-weight:800;letter-spacing:1.5px;color:var(--accent);
+     margin:36px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .market{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .mkt-table{width:100%;border-collapse:collapse;font-size:14px}
+  .mkt-table th{text-align:left;color:var(--sub);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);font-size:12px}
+  .mkt-table td{padding:8px;border-bottom:1px solid var(--line)}
+  .mkt-table tr:last-child td{border-bottom:none}
+  .num{font-variant-numeric:tabular-nums;text-align:right}
+  .up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
+  .mkt-note{font-size:14.5px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+  .mkt-note p{margin-bottom:10px}
+  .mkt-note p:last-child{margin-bottom:0}
+  .sector{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px}
+  .sector h4{font-size:14px;color:var(--accent);margin:10px 0 4px}
+  .sector h4:first-child{margin-top:0}
+  .sector p{font-size:14px;margin-bottom:4px}
+  .issue{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:14px}
+  .issue-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+  .stars{color:var(--accent);font-size:13px;letter-spacing:1px;white-space:nowrap}
+  .issue h3{font-size:18px;font-weight:800;letter-spacing:-0.3px;line-height:1.4}
+  .issue h3 a{color:inherit;text-decoration:none}
+  .issue h3 a:hover{color:var(--accent)}
+  .summary{font-size:15px;margin:8px 0 10px}
+  .why{font-size:13.5px;background:var(--accent-soft);border-radius:8px;padding:10px 12px;margin:10px 0;color:#1f3f6e}
+  .why b{font-weight:800}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+  .tag{font-size:11.5px;background:var(--tag-bg);color:var(--tag-ink);border-radius:20px;padding:2px 10px;font-weight:600}
+  .links{font-size:13px;color:var(--sub);margin-top:8px;line-height:1.9}
+  .links a{color:#2456a6;text-decoration:none}
+  .links a:hover{text-decoration:underline}
+  .brief{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px}
+  .brief-item{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .brief-item:last-child{border-bottom:none}
+  .brief-item a{color:var(--ink);text-decoration:none;font-weight:700}
+  .brief-item a:hover{color:var(--accent)}
+  .brief-item .desc{color:var(--sub);font-size:13.5px;margin-top:2px}
+  footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--sub);line-height:1.8}
+  @media(max-width:480px){h1{font-size:22px}.issue{padding:16px}}
+</style></head>
+<body>
+
+<div class="wrap">
+
+<div id="lang-ko">
+<header>
+  <div class="brand">KOREA ISSUE DIGEST</div>
+  <button class="lang-btn" onclick="toggleLang()">中文</button>
+  <h1>한국 이슈 다이제스트</h1>
+  <div class="meta">2026년 12월 2일 (수) · 수집분 기사 450건에서 선별 · 수집 기준 12/2 16:30 KST · 코스피·코스닥·환율은 마감 확정치, 국고채 금리는 12/2 오전 장중 기준(재경일보·연합)</div>
+</header>
+
+<div class="sector" style="margin-top:0;margin-bottom:20px">
+  <h4>오늘 세 줄 요약</h4>
+  <p>① <b>시장</b> — 코스피 <b>+1.22%(5,348.86)</b> 5거래일 연속 상승, 장중 5,400 돌파 — 美 SOX +4.71% 훈풍에 삼성전자 12거래일 만의 '20만전자' 회복, 외국인 5일째 순매수(4일간 6조+). 국고채 금리는 10년 3.94%대로 급등</p>
+  <p>② <b>이슈</b> — 워런 버핏 별세(96세): 포스코·삼성전자로 한국과도 인연 — 그리고 11월 물가 2.7%(금리 인상 후 첫 지표), 한은 "12월 근원물가 3% 내외" — 긴축 장기화 시그널</p>
+  <p>③ <b>체크</b> — 12/8~9 FOMC → 12/9 합병가액 '공정가액' 시행 → 12/14~15 G20 정상회의(산타랠리 분수령) → 12/15 '모두의 AI' 개시</p>
+</div>
+
+<h2>시장 종합 — 반도체가 끌어올린 5일째 랠리, 채권은 '금리의 역습' 지속</h2>
+<div class="market">
+<table class="mkt-table">
+<tr><th>자산</th><th style="text-align:right">가격</th><th style="text-align:right">등락</th></tr>
+<tr><td>코스피<br><span style="font-size:12px;color:var(--sub)">12/2 마감 — 5거래일 연속 상승, 장중 5,400 돌파 후 차익실현에 반납</span></td><td class="num">5,348.86</td><td class="num up">+1.22%</td></tr>
+<tr><td>코스닥<br><span style="font-size:12px;color:var(--sub)">12/2 마감 — 1%대 상승 출발 후 보합 마감</span></td><td class="num">732.20</td><td class="num up">+0.07%</td></tr>
+<tr><td>국고채 3년 금리<br><span style="font-size:12px;color:var(--sub)">12/2 오전 장중(재경일보·연합) — 위험선호·외국인 매도에 급등</span></td><td class="num">3.762%</td><td class="num up">+6.9bp</td></tr>
+<tr><td>국고채 10년 금리<br><span style="font-size:12px;color:var(--sub)">12/2 오전 장중(재경일보) — 20년물은 4% 돌파</span></td><td class="num">3.941%</td><td class="num up">+8.1bp</td></tr>
+<tr><td>원/달러 환율<br><span style="font-size:12px;color:var(--sub)">12/2 15:30 기준가(연합) — 엔/달러는 160엔대 후반, 원/엔 최저 행진 지속</span></td><td class="num">1,326.20</td><td class="num up">+0.10원</td></tr>
+</table>
+<div class="mkt-note">
+<p><b>코스피는 +1.22%(5,348.86)로 닷새 연속 올랐다 — 주인공은 다시 반도체다.</b> 밤사이 뉴욕에서 AI 투자심리가 살아나며 필라델피아 반도체지수가 +4.71% 급등(나스닥 +1.31%)하자, 코스피는 1.87% 높은 5,383.17로 출발해 장중 5,400선을 넘었다(연합·조선비즈). 삼성전자는 12거래일 만에 '20만전자'를 회복했고 SK하이닉스도 장중 '130만닉스'를 터치(연합·머니투데이), 반도체 소부장이 동반 강세로 마감했다. 외국인은 5거래일째 '사자'로 최근 4거래일에만 6조 원 넘게 쓸어 담았고(머니투데이), 장중 1조 원 이상을 순매수했다(연합). 반면 개인은 반등 나흘간 7조 원을 던지며 인버스를 사는 엇갈린 행보(연합·조선비즈) — 막판 기관·개인 매도에 5,400선은 반납했다(연합인포맥스·이데일리). 올해 증시 방어의 '구원투수'는 기타법인으로, 역대 최대 80조 원 순매수가 집계됐다(연합·매경). 증시 예탁금은 90조 원에 육박하고 빚투(신용융자)는 감소세를 지속 — 레버리지 없는 반등이라는 점은 수급의 질 측면에서 긍정적이다(연합).</p>
+<p><b>채권시장은 '고성장·고물가·고금리'의 삼중 조합을 계속 가격에 반영 중이다.</b> 11월 소비자물가는 2.7%로 석 달째 2%대 후반(기준금리 인상 후 첫 지표, 한국은행 — 이슈 ③), 한은은 "12월 근원물가 3% 내외의 높은 오름세"를 예고했다. 여기에 미 국채 10년물이 5%를 재돌파하면서(연합·한경) 국고채 금리는 일제히 뛰었다 — 3년물 3.762%(+6.9bp), 10년물 3.941%(+8.1bp), 20년물은 4%를 넘었다(재경일보, 오전 장중). 연합인포맥스는 "코스피발 위험선호 + 외국인 국채선물 매도"가 오름폭을 키웠다고 짚었다. 한은이 잠재성장률 추정치를 2.3%에서 2.4%로 올려 잡은 것(AI 붐 반영, 로이터·연합)도 '금리가 더 오래 높게' 쪽의 재료다. KIC는 "연준 0.5%p 인상설은 과도한 걱정"이라며 과열 경계를 진정시켰다(이데일리).</p>
+<p><b>환율은 1,326.20원(+0.10원)으로 보합권.</b> 미 증시 랠리에도 달러가 강세를 유지하며 상승 압력이 남았지만(이데일리), 연말 배당·성과급·법인세 납부용 달러 매도(네고) 수급이 하단을 받치는 '무거운 보합'이다(연합인포맥스). 엔/달러가 160엔대 후반으로 밀리자 일본 당국은 "필요시 단호 조치"를 재확인(연합) — 원/엔 재정환율 최저 행진이 이어지며 수출 가격경쟁력과 일본 관련 소비주(여행·화장품)의 양면 변수로 남아 있다.</p>
+</div>
+</div>
+
+<div class="sector">
+  <h4>업종 체크 — 반도체 소부장이 끌고, 전선·AIDC가 받친 날</h4>
+  <p><b>반도체·소부장</b> — 삼전 +3%대·하이닉스 +5%대 출발(연합), 코아시아 등 시스템반도체 테마 동반 강세(매경). KB증권 "11월 반도체 수출 사상 최대 — 2028년까지 호황"(조선비즈), 번스타인 "최근 매도세는 바겐세일"(연합인포맥스). <b>전선·전력기기</b> — 美 BAAJA 법안 하원 통과 소식에 전선주 강세(조선비즈), 산일전기 북미 수주 사상 최대(머니투데이). <b>AIDC·냉각</b> — 오텍, 구미 AI 데이터센터 1,000억 냉동기 공급에 상한가(조선비즈). <b>연료전지</b> — 블룸에너지-스페이스X 공급 소식에 비나텍 연이틀 급등, 티앤이코리아 +25%(머니투데이·조선비즈). <b>MLCC·기판</b> — "가전·폰 안 팔려도 부품값 뛴다"(이데일리) — 삼성전기·이수페타시스·대덕전자에 리포트 모멘텀(리포트 섹션).</p>
+  <h4>약세·그늘 — 카지노주 급락, 개미는 인버스</h4>
+  <p><b>카지노</b> — 롯데관광개발 -19% 폭락, 중국 카지노 규제 불확실성(단신). <b>수급 역설</b> — 증시 반등 나흘간 개인 7조 매도·인버스 매수(조선비즈·연합), 국내 증시 일평균 거래대금은 고점의 절반 이하(매경). 비트코인은 6만 달러 안팎에서 '최악의 11월' 후유증 수습 중(연합).</p>
+</div>
+
+<h2>어제 이슈 후속</h2>
+<div class="brief">
+  <div class="brief-item">증안펀드 10.7조 납입 개시(전일 ★★★) → <b>투자관리위원장에 강면욱 전 국민연금 기금운용본부장 선임</b><div class="desc">증권주는 저점 대비 20% 반등 — "거래대금 회복이 관건"이라는 숙제도 함께(이데일리). 예탁금 90조 육박·빚투 감소(연합).</div></div>
+  <div class="brief-item">11월 수출 1,216억弗 사상 최대(전일 ★★★) → <b>이형일 기재차관 "한국, 세계 4위 수출국 가능성 — 여섯 번째 '5040클럽' 전망"</b><div class="desc">수출 호조가 재정에도 반영 — 여야는 반도체 호황 세수를 깔고 2027년 예산에 합의했다(이슈 ⑥).</div></div>
+  <div class="brief-item">모건스탠리 "한은 내년 3.75%"(전일 ★★★) → <b>금리 인상 후 첫 물가 지표 2.7% — 한은 "근원 3% 내외 지속"</b><div class="desc">긴축 전망을 뒷받침하는 숫자가 하루 만에 나왔다 — 상세는 주요 이슈 ③.</div></div>
+</div>
+
+<h2>주요 이슈</h2>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SSFNZN25DUlFwcWtHTXFMN1o0Wk9ud1ZNb2xyeGxWMThMX3dvdkp0ZzdJWTVGVWJDMWQ0dWdXWHVFM3RfZ3BWUmJaRC1sN0M0UE9zT1RoNWc1a2fSAWBBVV95cUxNbXp0LUZEcHBqZmQ3RDFGRHRkT2hzQkhpUm5aY2Y1aDRSSG9sWExfN2RmZmpPbmFUZXdLYklPY0RmRzNOcms4b0lneFNjUzBEUVVkX2ZOdnRJZlhXQkxjemg?oc=5" target="_blank">'20만전자' 복귀 — 외국인 6조 쓸어담은 반도체 랠리, "조정 끝났다"는 리서치 합창</a></h3></div>
+  <p class="summary">코스피 5일 연속 상승의 엔진은 반도체였다. 미국 AI주 반등(SOX +4.71%)을 받아 삼성전자가 12거래일 만에 20만 원을 회복했고(연합·머니투데이) SK하이닉스는 장중 130만 원을 터치, 소부장까지 온기가 번졌다(연합·조선비즈). 외국인은 최근 4거래일에만 6조 원 이상을 순매수하며 복귀를 굳혔다(머니투데이). 리서치도 가세했다 — 이데일리는 "삼전닉스 조정 끝, 상승 시작 — 반도체 슈퍼사이클은 2028년까지"라는 전망을, KB증권은 "11월 반도체 수출 사상 최대, AI 수요·공급 제약에 2028년까지 호황"을(조선비즈), 번스타인은 "최근 반도체 매도세는 바겐세일 기회"를 냈다(연합인포맥스). "美 빅테크의 AI 메모리 재고는 열흘치뿐"이라는 재고 논거도 등장(매경). 다만 하나증권은 "앤트로픽이 이달 나스닥100에 편입되면 수급 블랙홀" 우려를 함께 짚었다(연합).</p>
+  <div class="why"><b>왜 중요</b> — 랠리의 성격이 '정책 수급(증안펀드)'에서 '펀더멘털(메모리 사이클)'로 한 칸 이동했다. 외국인 복귀 + 수출 실적 + 리서치 상향의 3박자가 갖춰졌지만, 금리(10년 3.94%)와 美 고용지표·FOMC가 남은 관문 — 밸류에이션 분모와의 줄다리기가 연말 장세의 본질이다.</div>
+  <p class="summary">🇨🇳 <b>중국 연결</b> — 텐센트·알리바바 등 중국 빅테크의 '엔비디아 예산 → 국산 칩 전환'(중국판 이슈 ③)은 중국산 가속기向 HBM·메모리 수요라는 새 변수 — 통제와 수요가 동시에 움직이는 국면이다.</p>
+  <div class="tags"><span class="tag">20만전자</span><span class="tag">외국인 6조</span><span class="tag">SOX +4.71%</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SSFNZN25DUlFwcWtHTXFMN1o0Wk9ud1ZNb2xyeGxWMThMX3dvdkp0ZzdJWTVGVWJDMWQ0dWdXWHVFM3RfZ3BWUmJaRC1sN0M0UE9zT1RoNWc1a2fSAWBBVV95cUxNbXp0LUZEcHBqZmQ3RDFGRHRkT2hzQkhpUm5aY2Y1aDRSSG9sWExfN2RmZmpPbmFUZXdLYklPY0RmRzNOcms4b0lneFNjUzBEUVVkX2ZOdnRJZlhXQkxjemg?oc=5" target="_blank">연합(종합)</a> · <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iOVpfdVAxdUJIVVV6eE1jUU5nX0R3UnZibVB2MGNHMm53OWl5cTNmSGRsZi00TjZKY0FlNVhSVk5xNGU1dmMydExCSnZrSVpHQ3R3VEVTOEMybnNaR01pTUNUSXV6RGtZ0gFuQVVfeXFMTXNTRXNRNURLd1N5R0dQcmE1TzJFaG5uQzVScjYzQWNiTzg0TXludG9tUFhZcGxPQ1hFMG9OMFI3eGVyeGRvXzB3d1E3T2xqdUhCdVhVSVhDTGs2ZnN0U2I5Mmx0N09VU3htUVYwdlE?oc=5" target="_blank">머니투데이(20만전자)</a> · <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wY0JWNFdCOFd2UHBfR0dqOEpySjg0cTJNVlVyUEk4dVRxZ1pyUl9zUlFESG5YUHBRRHFLRWNlVUhOcDdPdXYxbVl3OU9XYkJrQ294cTRoNWRLSlBFMFAxN05HTUI5ZTEz0gFuQVVfeXFMTWFuTjhkTGFkQ1Vjd2RNM0cyb09UeWRXR1V1ekxjWkZMYnprN2s2cGppSk05SXhHSGZGeFpFb25MQ1gtZkp5alIxay1JSlRLMXdzOUxNNldpWjRZY21vQVdyYWlhZ2p3LU42ei1KMWc?oc=5" target="_blank">머니투데이(외국인 6조)</a> · <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVBEM2tiN2ZTV0s3LVU3aUpsdlJlOGlMclp3a0JZVW91T0FkYTJ0LWlXRGE2aWdmRFhDRU43R1RRSXBtc3VObXpLQWwwMlRXNHFSTkJhTV9MWUpGVElqQmtxT1l0TDlCaXU1MERJdUdtamFDRFM3eXlfS0pCRXNMRQ?oc=5" target="_blank">이데일리(슈퍼사이클)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQ3ZJd0RENFlBd0g5aUlfZEJUck8tX201VzZQc0RlaEpOOVFtUTNUNFdJS1NGcHVLU25oZFhINVhPamRCeW1wNENyYThPSUFUWHI0MXhRWU5CdWhnR09nNzRYcFlZQ3NzUGhIN1lrTFY?oc=5" target="_blank">연합인포맥스(번스타인)</a> · <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzNUhlTjIxY0pSN3hiMld2Q3NGdVZPQnJCeWhuNXJGazRBdFNHN0JhV2R6QkI0a3RJQy1DZHhMd1BHZm9CTVU1RDhSaVk4V1RLd0NnSm81bUJ1OWPSAWBBVV95cUxOdktxSHhTdVRpWW1VdXMxV1BQeWY2c0hwcVkzbVZyMjdMaTMzOXJaZ1dtZEFzLTc4bTFodHFoTTFZTWQ1VXlxQnU3c0VQcm05S2lzTjBLNHhVaDdJZDN1OE4?oc=5" target="_blank">연합(하나·앤트로픽 편입)</a></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4aVRlWGpqbFdZbjJJd1dneHUyZVZod0ZocHhrRWtVQWVqYVhCMXM2dEVEZ2ZKc2g0YTV3R3hpc3huYW95SUxiVVd0MS1Od2JHTHFHVXZfclQzMFnSAWBBVV95cUxOZE9FTkJIQnNyZTF2dE04WkkwQjVCbGVDelVSR3p1TVJDc0NkQzNIWEw4VXlzNG9CbHpHelJvTllKVkhUME5sN1JPV1Bud1hoTnFGNl9WNjlsUUczX0dXNk8?oc=5" target="_blank">버핏 별세 — "삼성전자 투자로 수억 달러 이익", 대구를 두 번 찾은 '오마하의 현인'</a></h3></div>
+  <p class="summary">워런 버핏이 96세로 별세했다(연합인포맥스 종합). 한국과의 인연도 재조명됐다 — 버크셔는 포스코 지분을 장기 보유했고 삼성전자 투자로 수억 달러의 이익을 실현했으며(연합), 버핏 본인은 2007년 대구 공장(TaeguTec) 방문 등 한국을 두 차례 찾았다(연합). 국내 가치투자자들은 "한국의 모든 가치투자자의 스승"이라고 추모했고(머니투데이), 일본에서는 5대 상사 투자로 200억 달러의 평가익을 남긴 '비관 속 기회'의 사례가 회자됐다(연합인포맥스). 상품 쪽 파장도 있다 — 국내 상장 '버크셔TOP10' ETF 등 버핏 포트폴리오 추종 상품의 운용 향방이 주목되고(연합인포맥스·한경), 자녀들은 유산 대신 1,600억 달러 기부 관리권을 물려받았다(연합인포맥스). 트럼프 대통령을 제외한 오바마·빌 게이츠 등 각계의 추모가 이어졌다(머니투데이).</p>
+  <div class="why"><b>왜 중요</b> — '버핏 지표(시총/GDP)', 현금 비중, '모르는 것엔 투자하지 않는다'는 원칙은 AI 과열 논쟁 한복판의 한국 투자자에게도 유효한 좌표다. 버크셔의 후계 체제가 3,000억 달러대 현금을 어디에 풀지는 글로벌 가치주·아시아 자산 수급의 잠재 변수.</div>
+  <p class="summary">🇨🇳 <b>중국 연결</b> — 버핏의 생애 중국 투자는 中石油와 比亚迪 단 두 건 — 比亚迪는 "17년의 신뢰"를 추모했다(중국판 이슈 ①).</p>
+  <div class="tags"><span class="tag">버핏 96세</span><span class="tag">포스코·삼성전자</span><span class="tag">대구 2회 방문</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4aVRlWGpqbFdZbjJJd1dneHUyZVZod0ZocHhrRWtVQWVqYVhCMXM2dEVEZ2ZKc2g0YTV3R3hpc3huYW95SUxiVVd0MS1Od2JHTHFHVXZfclQzMFnSAWBBVV95cUxOZE9FTkJIQnNyZTF2dE04WkkwQjVCbGVDelVSR3p1TVJDc0NkQzNIWEw4VXlzNG9CbHpHelJvTllKVkhUME5sN1JPV1Bud1hoTnFGNl9WNjlsUUczX0dXNk8?oc=5" target="_blank">연합(한국 인연)</a> · <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNzFiWVhnYlQ2RXREdl9CaDFvcnR3ZUZ4VHZvMk9pZVJkcXplUUpTVFNBMVhlS2QtQjNVUTdnd2oxVG5sWW5NQnRwcUUzV2lSek5YNG41UjFLQ2PSAWBBVV95cUxPSVdlOGN5dzhfWG5xTmRtd1J5QkN3OEJaSFg1OHJZZWlSS2t1bGtjT2UxcG1UXzNNLWRMQ2JWX1NEUXJEWWtVZGNlbjVSNXljMFJRZG1rbEdDNjNDMXlCWGg?oc=5" target="_blank">연합(대구)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE84eWV5OTVReV9UTGh5LVhNVUxydlV1N01SeEpNU1dHR1E2dTVnSzJNWUhtMFpLXzB4U1N5NFgzRU1yT3E4UXlkMXFtU2ZFTF9rUHlsUk5MdkhaTGxTWEpsTDlSVllUYWtPcDVFSTVWaFo?oc=5" target="_blank">연합인포맥스(별세 종합)</a> · <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE8yUlRnX29qbUZvQzY1Q2VISEkzaC1rMVBGbFNqN2dnUHNGeGJ5b1NFUjI1RHY1ZlI4T3pyX3lFbzloVDFvUlNseWdwVldsRlRYMmhlVFVyeHlsOW5JMnpEYnV0bDdXamJpSWx5aHZR0gFuQVVfeXFMTzJSVGdfb2ptRm9DNjVDZUhISTNoLWsxUEZsU2o3Z2dQc0Z4YnlvU0VSMjVEdjVmUjhPenJfeUVvOWhUMW9SU2x5Z3BWV2xGVFgyaGVUVXJ4eWw5bkkyekRidXRsN1dqYmlJbHlodlE?oc=5" target="_blank">머니투데이(가치투자자)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBkbi02UDcxSWpjRExIaTRhczlHYU5tLVFtZms1VG1iMWNyNEFxQkhsNEx5OHgwR0RVcHFzNjVDX1RUYUh6Z1p2c2tnNGxVZlBjdmZqZEpEZEhDeXZPNVRLZmd3MkZ1QmZhSlNjRHFmRzA?oc=5" target="_blank">연합인포맥스(버크셔TOP10 ETF)</a> · <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vNlI0M212T01CN3kzbXpNSHJOX3ZaQ3pnRUMycHNVODJqWXVGb2V6SEZtS2RtX0diZVlFaFBYeXJyeVdFekJJMTZxY19xTzdyRkpianhzZzNKUQ?oc=5" target="_blank">한경(버핏 ETF)</a></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RWEZtQmpLaWZFdi1mWnNDdXE2RDBIZUZLVTFpZWtxeXpDOW9URDJMV2hXZkUxTENQNzdvQTMzNnhHbWFaTmFmcktKRXlwUm5hR19UdGJNNWZCQmw2eXpha2ExWUcyZw?oc=5" target="_blank">11월 물가 2.7% — 인상 후 첫 지표도 '끈적', 한은 "근원 3% 내외 지속" · 잠재성장률은 2.4%로 상향</a></h3></div>
+  <p class="summary">기준금리 3.25% 인상 뒤 처음 나온 물가 지표가 2.7%였다 — 석 달 연속 2%대 후반이다(한국은행 보도 종합·로이터 "7개월 최저"로 소폭 둔화). 문제는 속살이다: 한은은 물가상황 점검에서 "12월 근원물가가 3% 내외의 높은 오름세를 이어갈 것"이라며 수요측 압력 확대를 지목했고(연합·연합인포맥스), 스테이트스트리트는 "물가 정점은 내년 1~2월 — 'K-보너스'가 수요측 압력을 키운다"고 봤다(연합인포맥스). 같은 날 한은은 2026~2028년 잠재성장률을 2.4%로 상향 추정했다(종전 2.3%, AI 붐 반영 — 연합·로이터). '성장은 세고 물가는 끈적한' 조합은 추가 긴축 논거다 — "유가보다 무서운 근원물가, 기준금리 3.75% 가나"(한은 보도 인용 기사), 시중은행 정기예금은 4% 시대로 진입하며 7개월 새 100조 원이 불었다.</p>
+  <div class="why"><b>왜 중요</b> — 전일 모건스탠리의 "내년 3.75%" 전망을 하루 만에 데이터가 뒷받침했다. 국고채 금리 급등(10년 3.94%)·예금 4%대·주담대 6%대의 '할인율 상승'은 증시 랠리의 가장 확실한 역풍 — 12월 FOMC까지 금리 민감 구간이 이어진다.</div>
+  <div class="tags"><span class="tag">물가 2.7%</span><span class="tag">근원 3% 내외</span><span class="tag">잠재성장률 2.4%</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RWEZtQmpLaWZFdi1mWnNDdXE2RDBIZUZLVTFpZWtxeXpDOW9URDJMV2hXZkUxTENQNzdvQTMzNnhHbWFaTmFmcktKRXlwUm5hR19UdGJNNWZCQmw2eXpha2ExWUcyZw?oc=5" target="_blank">한은 보도(첫 지표)</a> · <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdWg3VF9rc0k3RkFjckgwYi1PLWtTdmRVVVpUNi1lMl9aMnY3T1dXak53NllFbHRDUjk3RWNTYlVqaVdfVDY4M295RjJLS2s5M2dsN2wwSGVkeUXSAWBBVV95cUxQSHFoUzdsSkJSdE8wTVluV2tZR1daQ2JtM3RxbUdKTWJhaU01eDA2dWlfM1ByOXdzcUlkMGU3UXk2TG9xVlpCOGhDdnRCU0YxOEZsaW9KVFJFbHAxTXd0bm8?oc=5" target="_blank">연합(근원 3%)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5tUm9oNy1SS1ZrQTF3Qzl3bG5LRndaUE9RV1pvYUZxcXFSX09QdWJzX0hMYmJET3Nkd3dIcmtScVlrNk1Id0hWLW42aUVzWGRSOW1BN3VZUEZFY3RSLXVRNEdHby1WcXphOG9WXzNNd0c?oc=5" target="_blank">연합인포맥스(수요측 압력)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0zeTVtajNDVUJUbTBHbV9SeGRTUk12VElkUmxhTzJKTktMQ1ZzQlVVNFFLdHNZVS0xcE9iN3A4LVlhVWxCdWg3X18yTVVjaTJVU0Q0MkNmb0szcWQ1S1V0OTExUU5hN3RSSUhCMFp5NWQ?oc=5" target="_blank">연합인포맥스(잠재성장률)</a> · <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1VXUHR6YmRlem5DMUFyYnZjOW5QU1d3V3JCaWw4anVIZ1BMY2RqVkw1a0F6VXAtTmkzTkNBMzJERmwyYnViYVZrVmp1WVMweVdNbWVITElvNzcweEwtTVR6RFN2cmFWb3dhSENOOFJvSXpsQ3pHM2F2bkl3T0ZCYlpyMThGeEgzb1dwekJuc0tpOTNnOEdRWXliS3dFVld4VUN0YjhoX0tnMEVNWXVxU3FqUXNWbVRnLV9qYnpRLThLcjA?oc=5" target="_blank">Reuters(잠재성장률·AI)</a> · <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5" target="_blank">Reuters(물가)</a></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWlB6WUlsVDlOTFJ0MU1LWVBkTTNtMFZvTktjUHJ4ZFpaUFdaaUk3Q2x6Z2dSZ2t4ZG5BZlQyTFZueGY3TkdPWHJXWXVnM29RT2hEaTNBSjA5VXPSAWBBVV95cUxQcXhfNnJ4emdlNGNPckw1OElseFE0d2NaNGswNFJDUnV2NktiSG5ldzNJRDB4eFhzMVFHUkg5aWtvdUFSMS1SQU1fc2JvOGo4SkJZYUp3YXZWbndJaXRyMkE?oc=5" target="_blank">'100조+α' 시장안정프로그램 내년까지 연장 — 연내 회사채·CP 20조 매입</a></h3></div>
+  <p class="summary">금융위가 100조 원 규모 채권·자금시장 안정 프로그램을 내년까지 연장한다고 발표했다(연합·금융위 보도). 금리 상승기 연말 변동성에 대비해 회사채·CP 매입 프로그램을 연내 20조 원 집행하고, 필요시 '+α' 증액 여지도 열어뒀다(연합인포맥스·매경). 주식 쪽 짝인 증안펀드는 투자관리위원장에 강면욱 전 국민연금 기금운용본부장을 선임하며 지배구조를 갖췄다(연합). 국민성장펀드의 정책성 펀드도 7.2조 원이 조기 결성돼 이달 첨단산업 중소·중견기업 투자를 시작한다(조선비즈·금융위 보도) — '채권(100조)·주식(증안펀드)·성장자본(국민성장펀드)'의 3중 정책 수급 라인이 연말 장세에 모두 가동되는 셈이다.</p>
+  <div class="why"><b>왜 중요</b> — 금리가 오르는 해의 연말은 회사채 차환·CP 롤오버가 가장 약한 고리다. '물가 잡는 금리 인상'과 '신용시장 떠받치는 매입 프로그램'을 병행하는 구도로, 크레딧 스프레드가 벌어질 때의 하방 버퍼가 명시된 것 — 긴축 국면에서 회사채·여전채 투자심리의 기준선이 된다.</div>
+  <div class="tags"><span class="tag">100조+α 연장</span><span class="tag">연내 20조 매입</span><span class="tag">강면욱 위원장</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWlB6WUlsVDlOTFJ0MU1LWVBkTTNtMFZvTktjUHJ4ZFpaUFdaaUk3Q2x6Z2dSZ2t4ZG5BZlQyTFZueGY3TkdPWHJXWXVnM29RT2hEaTNBSjA5VXPSAWBBVV95cUxQcXhfNnJ4emdlNGNPckw1OElseFE0d2NaNGswNFJDUnV2NktiSG5ldzNJRDB4eFhzMVFHUkg5aWtvdUFSMS1SQU1fc2JvOGo4SkJZYUp3YXZWbndJaXRyMkE?oc=5" target="_blank">연합</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9Rb3NMSzZVVWxBbEp6NkpWTzBlSlNJSHdFNG5MUGYwY2VwME1pTk1FVnBMbklBMXl2dUZvQWJ3T3U1QUxqWk1ybV8ybnRBaTk5YUEyNW1yeXNxS0xPVjMwRUhYUjdJdGgyMWJOLTFvQ3DSAXRBVV95cUxQV0FLdVRkWHpfOU9XbDdDM1hPREJvazIwcXdMd0h3bl85UUpiYVl3Z2ZWQmd1dVlVTTVabTNIZFpfbVVjNm5zRDlqOVR2ZVEtTXBmMkgzV0Nsb3BCdTRvTTVYNVpzd0JlSFR1UU5uUmg5cW1Qbw?oc=5" target="_blank">연합인포맥스(20조)</a> · <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbHpwWDIzVlM2Wm4takJnNk9MMWNGQ185U2RPQWpiYUdsV1NxVjN3a3pMQmJXT0ZLdE9UbEFrOEktcHJLeUtOTFBFd2czazZ3cFNwcW1yWUVfZElYWGQyMmFLUUNLaVQwaHM3OXRUZGZSVWQ5?oc=5" target="_blank">금융위 보도</a> · <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE56S1FhSEgtVzhyWnY3UVI4SGc2NG5hQUdkNy01OElvOVFsZDVzZjRJamlGYl9KOExiei1BRG9QQVdYZ3N5R3ZFbnpWN0Z2UVhrbXlOUy1LcVM4d0nSAWBBVV95cUxPY09tMG5HajQxQThzTkZrTzdIUXNldGJTYWdOME11Y3RaTGt3VElOVXhjNDh6REFqOGJrckEyTVd3cndTS3k3cEV0TjV2S0hub3NWUjdLckhzX1VveTBEaFo?oc=5" target="_blank">연합(강면욱)</a> · <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE05ZlpHX0xuaDRxb0RoVTJ6WUpCNTl6Y2dIQWxndHg3MDZuOE9jNXpwLTV5SGNoWVFsdGxCaVFBV2ZUNE1qRlJ3OWtYWEdMN0dyM0E?oc=5" target="_blank">매경</a></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzIxbUR4V2lCaVlvN2dwMl9jX1JvUmpSRVZyUzZ2VE0yT2U5dlJLY0ZlQUdUNFcwMkk4NUgtUnpubVhaVHF2cXJmNG5OXzNjSERycXV5NHVQanJ5Y1ZyY0wxbDFtdThjQjRFVVR1ckZ0Z0tGaHVrVUE2eDlwWXhUMEVBc3ZxMVFQTi1LYjhhOXFBODItNkxxcnJIMTdkU1NHMEg3VlU4QzliYUYyYU1tWU9ndG4?oc=5" target="_blank">정부, EV 보조금·세제 전면 개편 — 'BYD 공세'에 국산 공급망 기여도로 맞선다</a></h3></div>
+  <p class="summary">정부가 전기차 보조금과 세액공제 제도의 전면 개편 패키지를 내놨다(블룸버그 "BYD 등 중국 업체 공세 대응"·로이터 "국산 EV·자율주행 육성 패키지"). 핵심은 보조금 산정에 '국내 공급망 기여도' 반영을 강화하는 것 — 배터리·부품의 국내 조달 비중이 높을수록 유리해진다(연합인포맥스). 배경은 뚜렷하다: "안방에서도 밀리는 국산 전기차"(연합인포맥스)라는 위기감 속에 BYD가 국내 수입 EV 시장을 빠르게 잠식 중이고, 자율주행 규제 완화도 패키지에 담겼다. 중국 财新도 이 소식을 "비야디 등 중국 기업 경쟁에 대응한 한국의 제도 개편"으로 비중 있게 전했다 — 미국 IRA식 '공급망 연계 보조금'의 한국판이라는 평가다.</p>
+  <div class="why"><b>왜 중요</b> — 보조금 룰 변경은 국내 완성차(현대차·기아)·배터리 3사에 직접적 수혜 구조를, 중국산 EV에는 가격 경쟁력 상쇄 요인을 만든다. 다만 WTO·통상 마찰 소지와 소비자 선택권 축소 논쟁이 따라붙는 재료 — 중국의 로봇·희토류 수출통제 국면과 겹치며 '공급망 블록화'가 소비재까지 내려온 사례다.</div>
+  <p class="summary">🇨🇳 <b>중국 연결</b> — 같은 날 홍콩 시장에서 比亚迪는 -7% 급락(중국판 이슈 ④) — 중국 EV의 수익성 조정과 한국의 제도 방어가 동시에 진행되는 구도다.</p>
+  <div class="tags"><span class="tag">보조금 개편</span><span class="tag">공급망 기여도</span><span class="tag">BYD 견제</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzIxbUR4V2lCaVlvN2dwMl9jX1JvUmpSRVZyUzZ2VE0yT2U5dlJLY0ZlQUdUNFcwMkk4NUgtUnpubVhaVHF2cXJmNG5OXzNjSERycXV5NHVQanJ5Y1ZyY0wxbDFtdThjQjRFVVR1ckZ0Z0tGaHVrVUE2eDlwWXhUMEVBc3ZxMVFQTi1LYjhhOXFBODItNkxxcnJIMTdkU1NHMEg3VlU4QzliYUYyYU1tWU9ndG4?oc=5" target="_blank">Bloomberg</a> · <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWi1wSEJkc0tyWkZIaU9XZ0NlMjlDUVB2RXJQMmJwaHNhM0xPcjc2VXZEV2lHMW0yM0JaRjNQdHg0eDN6LUhpZVdoZnBjcVFYOUFiVGh1NmRoeGhYMXhFWEd0OVQ5a0RfZkFlTWRvU3g3T0tLS09zWXFTMFpfMlgwYmZGb0ZHR1dUQUx1dERhbUY5YkNQblBzd3dHQXpQcEsxTUFNczA1cnlpOFNqVGZmZFduOHJEVjg0c2NRV3BVNHRMLVNGWXpzaVFTbDh1cFpmMnlwUG1MRlFodw?oc=5" target="_blank">Reuters</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9tX2ZwR1N1cFZ2Z09LVW84VndRTWVldGZ4S3B2Mkcxb0NIajNWQ0dBdDVGRWpLZUxveHMyVEQ4YTlodzJYT2JEb1BMaWR1NzNteHZRZWZIUW9DOERJeE9LSnZxdnhtMVU0SXYtZmV3U3g?oc=5" target="_blank">연합인포맥스(공급망 기여도)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0zdlk3ZWRPVjh6bHNpZFZ3SE54UjB6R2s0VFNFZE1nMzRWeFgwTXF3MWt3NkR4SkpLMVZoWWNqTzhPRFpRU3FpUkZrRk1nNzE1bzBmN09BZEtNT3g4M1QwVkg4SGNiOHFuVkZWMVozb3A?oc=5" target="_blank">연합인포맥스(안방)</a> · <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE50VEsxalJ2Yjk1SWcxb0J5eThiNFkxbkwyTEpkeFgtOWR5dzRaTGk1bmtMNzB6N3J4bGdBN241aGc1bU8yX0s0UUEtVkYtUC1qSnVRZTU1WjZVcm91VGtnOWo2OA?oc=5" target="_blank">财新(중국 시각)</a></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5" target="_blank">여야, 2027년 예산 합의 — '반도체 세수'로 국채 발행 줄인다</a></h3></div>
+  <p class="summary">여야가 내년도 예산안에 합의해 본회의 처리 수순에 들어갔다(연합인포맥스·로이터). 블룸버그는 "한국, 반도체 붐에 기대 역대 최대 예산을 늘리면서도 국채 발행은 줄인다"고 요약했다 — 반도체발 세수 호조가 '지출 확대 + 공급 축소'를 동시에 가능하게 한 구조다. 쟁점이던 미래대응기금은 정부 자체 변경 범위를 30%에서 20%로 줄이고 국채 상환 근거를 신설하는 선에서 절충했다(연합인포맥스). 국민의힘은 초과세수 국민배당('K-보너스')을 "수요측 물가 압력"이라고 비판했고, 한은·스테이트스트리트도 같은 지점을 짚었다(이슈 ③) — 재정이 물가와 싸우는 통화정책의 발목을 잡을 수 있다는 논쟁은 계속된다.</p>
+  <div class="why"><b>왜 중요</b> — '국채 발행 축소'는 금리 급등기에 수급 측 완충재다. 다만 금리가 오르는 이유(성장·물가)가 세수 호조의 원천이기도 해서, 채권시장엔 '공급은 줄고 펀더멘털 금리는 오르는' 복합 신호 — 내년 국고채 발행 계획과 WGBI 자금 유입이 다음 체크 지점.</div>
+  <div class="tags"><span class="tag">예산 합의</span><span class="tag">국채 발행 축소</span><span class="tag">K-보너스 논쟁</span></div>
+  <div class="links">원문: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5" target="_blank">Bloomberg</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE96OXgtaklBdmx4SHN0eGVkSnJkX05NNlAwQzJRQkJCZElRZUNDUTdWaG1vQjlrWThfdEItNE81Y1luLXVUc0pVc3cydm1xd0tqVnR3bjNjczBGWGxMVU1kYTg3aXV0TjZxVXo0aXVrMWLSAXRBVV95cUxOVEJXUkE0Q2Vxaks1M2JzbDl6N29IOGFSMXZCNDYycDhjR0dzYVoyNDVtazY3Z29rUFpwckVwQ2g0UWl6NTBqQW81a2xKTjJYMWRvOXlTQ092LWhkTVFYNHFIWm12UlJiVW1rMXNHd0RYWnpnYQ?oc=5" target="_blank">연합인포맥스(합의)</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBCYnhXeHpPVjQwZmh5MTg3YXFBeV94cGpubDV1TFI0ZWhUN05nMFZ4eXpjdWQ1a0tIcl9WYk1PSFp2Zy1CM2hxeWVDM2FXU2o3OFIxX0tNUE1NM0NFYWpFX2NxUzMwVEhxeU9jaDdybkjSAXRBVV95cUxPbUQ3RXoyZTdBVFlzWHZXSkZmQXo2S0tLRDZnNk5WVzI1MWZEMkpqYkNaUXdDOW5YdEQtTjFmWjRIUFV2Y1hCTXVwUjE4ei1YQ3NPdnF3a1J1N011Q3c5M2tpTkRrbTJIWjZxQjRMVllsNjV5ZA?oc=5" target="_blank">연합인포맥스(미래기금)</a> · <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFBPdlFKUEFvT0xsNnRSWTZHSHdGWURZSlFtcjRfN0tVU2RXTHROTlZaQ1REdUJlVFg2c18yMEQtWGJydlgtbUJLaDBhQ1FURHZTSmVMYTl2VUt3NXY1TDZyV0FSX1VXQUptVk9hVHROODByTVZOODhnVWY0TXFBWk9RQUp6c01uMl82ZDE3Z2NCdXlrT19LOXhVb0NhU1NGVGxDTEdyUVpfVnJ2enRzcEY0WnFmX1R2bFE?oc=5" target="_blank">Reuters</a></div>
+</div>
+
+<h2>다음 체크포인트</h2>
+<div class="brief">
+  <div class="brief-item">12/5(토) 새벽 KST 전후 — <b>美 11월 고용보고서 등 주요 지표 주간</b><div class="desc">(머니투데이 "젠슨 황·美 고용 변수") 10년물 5% 재돌파 국면의 다음 촉매 — 반도체 랠리의 외부 변수.</div></div>
+  <div class="brief-item">12/8~9 — <b>FOMC</b><div class="desc">(전일 승계) 월가 '추가 인상' 베팅 속 — 한은 3.75% 전망(이슈 ③)과 같은 방향이면 성장주 할인율 이중 압박.</div></div>
+  <div class="brief-item">12/9(수) — <b>상장사 합병가액 '시가→공정가액' 전환 시행</b><div class="desc">(전일 승계) 외부평가·공시 강화 — 중소형 증권 M&A 재편(단신)의 가격 산정 룰이 바뀐다.</div></div>
+  <div class="brief-item">12/14~15 — <b>G20 정상회의</b><div class="desc">(매경 "산타랠리 진짜 승부처") 통상·환율 의제가 걸린 연말 최대 매크로 이벤트.</div></div>
+  <div class="brief-item">12/15(화) — <b>국민 AI '모두의 AI' 서비스 개시</b><div class="desc">(연합인포맥스, 명칭 확정) 국가 AI 드라이브의 소비자 접점 — AI 소프트·플랫폼 테마 캘린더.</div></div>
+</div>
+
+<h2>증권사 리포트 — 산업·개별종목 우선</h2>
+<div class="brief">
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5wTGt2NjJTRHhzWk8yMGxKZ3g3UzFJWkdlU1ByMmoyWlJRbC1sVDR1VmtkWXlrWk9HU3R2U0NJUnVFZ2NPLVhfcDRrcmZOTDlhczI0RGJjQ1ZTNDB0Um1ocG5TNjhKM1FuenVYUi0wODEzakxvSWJV?oc=5" target="_blank">개별 — 다올투자증권 · 삼성전자(005930) 목표가 30만원 제시</a><div class="desc">핵심 논거: "메모리 슈퍼사이클의 이익 레버리지가 기존 추정(28만원 하회 전망들)을 웃돈다" — 같은 날 '목표가 40만원 유지' 보고서도 회자(매경) — 복수사 동시 커버의 관심 집중 신호.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQU5aeUpDVDdJTHozOS10OFRsM1JWOEw5Qk5PRk9KbGxSYmZGVkh5d2U2NW9kYWVUWm1zRjBnZTBfQ0ZJS1JRUWdweDJmQW1VcXhhN3p5NEYwVE5BazAyTW9UWEY1b1IwOFE3RUdndGFNQTlCbkpBNTBtS0VyS01KNnowd2JGNllP0gGcAUFVX3lxTFA4QmVzZFpmSU5Dcl9oZ1FGNDhPU2o4bVQyUHZKRk91TUYxMkZycE93TVl4TDA5U1ItX2NJbm1IVVFGbGt6T3hGenlubUV3R0VzaGdJbDM0NVUzTnhTcHpaR0tZN0dPWmtlU1VpQzV3RTlJWjBGUmtFWFBDN3o5cWZaUUt5Q3NzZUVDS1hKR01RMFJtSjVfUEdabEhGZQ?oc=5" target="_blank">산업 — KB증권 · 반도체: "11월 반도체 수출 사상 최대 — AI 수요·공급 제약에 2028년까지 호황"</a><div class="desc">핵심 논거: "공급이 수요를 못 따라가는 구조적 부족 — 가격 주도 사이클의 연장" — 오늘 랠리(이슈 ①)의 리서치 축.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0JhTWZhQXlJampjZUxZRTM2VTJwMV9qcnJkTHo5QVJ6N1FxT3AtWUlVRmJnTXRzY2JURk56TTNLeUc5d0V1eUFXeVNoMXh4bmVySVdoU3ZxZ0FMMHFxb01GTE9wQ19nX09zTlVnT0d5Y1dJMURUZHNBYTRWZWdfQQ?oc=5" target="_blank">개별 — IBK투자증권 · 피에스케이홀딩스 목표가 25만원 신규 제시</a><div class="desc">핵심 논거: "AI 패키징(어드밴스드 패키징) 장비 수혜 본격화 — 신규 커버리지" — HBM 후공정 체인의 실적 가시화.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uYklkc2paaDFnck1VTHV1aS1ZSEtoQ3BDcnJ0VXNZTFZBLTJ4cXVOcTlpYUlzbnI3OGVLYmJVTXpLX1VzYk13dEczbE1sSzM0b2c?oc=5" target="_blank">개별 — SK증권 · 삼성전기(009150) 목표가 135만원으로 하향 (투자의견 유지)</a><div class="desc">핵심 논거: "실적은 늘지만 멀티플 평가가 낮아진다 — 이익 추정 상향에도 밸류에이션 보수화" — MLCC 가격 강세(업종 체크)와의 온도차가 포인트.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXc1VEoyRUl5UVJUVnRLMmp2Wk5Qc2treDJJZVFQbGVNNUtwQ3M2X09oNm5BZ3EyRzllWHJ3b280NVNSVjZwUktnbGtocVZWZHR3aVBWY2tua0xZeHg2ekNiRXRlUGdLVGlUdzZvT3REY21wZlZFSkZTYXNwY19qZQ?oc=5" target="_blank">개별 — 하나증권 · SK텔레콤(017670) 목표가 14만원 유지</a><div class="desc">핵심 논거: "해외 통신요금 인상 흐름 속 내년 5G 요금제 개편 시 ARPU 상승 — 8년 만의 요금 인상 기대"(조선비즈).</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2ZTg0R2VMcGJ6UmxXcDY3MGdHY2RpRWVVVlNQOE5BV1Z1ZmpBejIzWmR4bHowQUE3Q2lYUmFlTW9kZFgtLWN0M2M4LV96b25MWml5YzNKWDhXWnE4blFJbtIBYEFVX3lxTFA2ZTg0R2VMcGJ6UmxXcDY3MGdHY2RpRWVVVlNQOE5BV1Z1ZmpBejIzWmR4bHowQUE3Q2lYUmFlTW9kZFgtLWN0M2M4LV96b25MWml5YzNKWDhXWnE4blFJbg?oc=5" target="_blank">전략(대표) — 한화투자증권: "코스피 바닥 지났다 — 12월 밴드 5,000~6,500"</a><div class="desc">핵심 논거: "낙폭 과대 + 정책 수급 + 반도체 실적의 삼중 바닥 확인" — 삼성증권은 "내년 국내 증시 핵심은 '잃어버린 멀티플의 정상화'"(연합).</div></div>
+</div>
+
+<h2>단신</h2>
+<div class="brief">
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNTV9DeU55MDJMSld6X3FOOGRRYmh2SDREaDFIY2dvWW1vMHlNaUVkdjJUSGNXdjJ3MTJhUFd1MVFzdTg2X1FSTTV2T3VGSjZaNklzSjJOQ2pWaU1zWWNZanpiLWdmaXFWMnRScnhYWkFOS21jNWdKNFFjdTY4MW5oeA?oc=5" target="_blank">롯데관광개발 -19% 폭락 — "중국 카지노 규제 불확실성"</a><div class="desc">(이데일리) 연합인포맥스는 "중국이 기존법을 묶었을 뿐인데 한국 카지노주만 과민 반응"이라고 짚었다 — 중국인 VIP 의존 종목의 규제 민감도 확인.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9UbnVTWEFJcHJITGJUWFduMTRQZFM1YkM3SmNBRktFRTBCR3UySHVUQnlNMGNKYnZxMHhtejlBQVN3Y2hodFg2cnVFYXAwTzRmZXlYU1FuQ0lqTVJDNkk3eS1aWDRRM2hPM05vaEhpUDBRSU5Z?oc=5" target="_blank">미공개 M&A 정보로 200억대 부당이득 — 상장사·PEF 임원 적발</a><div class="desc">(이데일리·조선비즈) 주가조작 합동대응단의 압수수색 — 12/9 합병가액 제도 전환을 앞둔 M&A 정보 관리 경고.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVjdMeWxhRzdNN0g3Q0NJSnJYRVQ1eHduV3d0bVgxczQ3U3d3S0xjc3MxVU5FV3JYaGRMTmxER2N0cnp6NHRGRVNLR0NRTVNjYWxKb1FWa3NUWVHSAWBBVV95cUxQSHZKUDc1c1pOUnVKZEwxeEQzbndJTDNneVhzMnhBWHVKeXNYWTRUazJjSmZNX3d4NU9GbzBib0FId01JWGZxdjBTaEJVcGpfcmVfQ3F0aFpDU2RXYTVpYjY?oc=5" target="_blank">OCI, SK실트론에 반도체용 폴리실리콘 8,000억 장기공급</a><div class="desc">(연합·머니투데이) 반도체 소재 국산 조달 체인의 대형 계약 — 웨이퍼 증설 사이클의 방증.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE44QnVMOWpkTGdBdThKSlJZOG9KeXRBWDEtNDUzQjhvTU1kampmN2FVM3FPWkhPNE1JQ05hVUtxMjRneWp2MThfd1lYOUotbWJaUTVxVHZrQi1hU2ExaE0yYWJhT0RGd0JVamxtMFpIQVTSAXRBVV95cUxNOE5UanhVbE5xVkJMUmd0M0I4T1MyWnFIMTBBdU9rMFBxUl9VQVhsdGwxb1RaWVdSbS1RZFFrWkdWU1pyM19RbmJuMmpKYmE3U1RMelg0akZ4UG9qa0dYOWRpUmhsYVI5Q0hGUkl6VTgyX1lwbQ?oc=5" target="_blank">삼성화재, 위탁업체 해킹에 고객정보 18건 유출</a><div class="desc">(연합인포맥스) 거래소→NH證·한화생명→삼성화재로 이어지는 금융권 연쇄 해킹(전일 이슈) — 금감원은 해킹 대응 인력 긴급 확충.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pWG9CYXNROTllZEoyNXlwWG5naDNTYTJOSzJnT3prT2FITXJBSmdxSFMxX3JsZFE1ck1tNExSRnRSdUFiYWZqYnFPNDZzdE9aUS1IazI4Q0dKN03SAWBBVV95cUxObzZIOW5pOENMZWpLdjQ2VjFoTUJZYVFPbGxzQkwwM1BTUEVURUhsQ2tFV3ZFVVM2aUNDbElUeERUaGZXdTBpLWVGS0hRakxoNjZLTFhpQVcyYWVOa0pSWmk?oc=5" target="_blank">블랙록, 美 주식 '비중확대' 상향 — 7주 만의 유턴</a><div class="desc">(연합·이데일리) "기술주 조정은 기회" — "AI 투자 둔화 시 금리 인하 논의 재부상" 전망도 병기(연합인포맥스).</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Tall1aEpULU82NWpYR19lYVlSTkIyUUxMMUVmNlU5ODJadjdKcFNtTkhSRVJVbjVpc0VKUUhVaEdRY3lYNlFPRXZjeWpLdEd6aTJiQUtBMEFtdw?oc=5" target="_blank">스페이스X, 402억 달러 GPU 담보 증권 발행 추진 — "역대 최대"</a><div class="desc">(한경·연합 "AI 부채, 회사채 밖으로") GPU가 담보가 되는 AI 크레딧 시장의 탄생 — 블룸에너지 연료전지 수혜 테마(비나텍 급등)와 같은 줄기.</div></div>
+  <div class="brief-item"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzS3dTdDZ3U3ZxVmpQRG4ybGhXTDQxOUVFZUI3WFVnV2lwZXZvcVlEeVJDbE9JX0RKWThIMDdIN2J6S3pkVzFuTTczdEY4UDhXMFNjNjFuRUJfX1HSAWBBVV95cUxNaUUzdGRjMmpoZHV1cmlkaS1LQ3AtVjBrRGczeVNERk5UVDhEWUxqancwNVJhaHNPZDUtXzFUOWE1bkNJY3dWMFN5dmhZRkdJRWJldDc1bjVWVTRob1o5VWE?oc=5" target="_blank">서학개미, 지난달 美 주식 7.3조 순매수 — 올해 최대</a><div class="desc">(연합) 미 증시가 흔들린 달에 오히려 최대 매수 — 국내 거래대금 반토막과 대비되는 자금의 방향.</div></div>
+</div>
+
+<footer>
+방법론 — 직전 24시간(12/1 16:30~12/2 16:30 KST) 수집 기사 450건(국내 매체·한은/금융당국·외신·리서치 보도)에서 투자 관련성 기준으로 선별. 코스피(5,348.86 +1.22%)·코스닥(732.20 +0.07%)은 거래소 마감치(연합 등 교차), 원/달러(1,326.20 +0.10원)는 15:30 기준가(연합), 국고채 3년(3.762% +6.9bp)·10년(3.941% +8.1bp)은 12/2 오전 장중 기준(재경일보·연합) — 당일 최종호가수익률 확정치는 생성 시점에 미공표라 장중치로 싣고 기준을 명기했다. 유료 매체는 제목과 공개 리드만 사용. 이 다이제스트는 정보 요약이며 투자 추천이 아니다. · <a href="index.html">아카이브</a> · <a href="../2026-12-02.html">중국·홍콩판 →</a>
+</footer>
+</div><!-- /lang-ko -->
+
+<div id="lang-zh" hidden>
+<header>
+  <div class="brand">KOREA ISSUE DIGEST</div>
+  <button class="lang-btn" onclick="toggleLang()">한국어</button>
+  <h1>韩国市场日报</h1>
+  <div class="meta">2026年12月2日（周三）· 从当日采集的450篇报道中精选 · 采集基准：12/2 16:30（韩国时间）· KOSPI·KOSDAQ·汇率为收盘确定值，国债收益率为12/2上午盘中值</div>
+</header>
+
+<div class="sector" style="margin-top:0;margin-bottom:20px">
+  <h4>今日三行摘要</h4>
+  <p>① <b>市场</b> — KOSPI<b>+1.22%（5,348.86）</b>，连续第五个交易日上涨，盘中突破5,400点 — 费城半导体指数+4.71%的东风下，三星电子12个交易日后重回"20万韩元"，外资连续五日净买入（四日累计超6万亿韩元）；国债收益率大幅走高，10年期升至3.94%</p>
+  <p>② <b>议题</b> — 沃伦·巴菲特逝世（96岁）：曾投资浦项制铁、三星电子，与韩国亦有渊源 — 同日，11月CPI上涨2.7%（加息后首个物价数据），央行预计12月核心通胀仍在3%左右 — 紧缩长期化信号</p>
+  <p>③ <b>关注</b> — 12/8~9 FOMC → 12/9 合并定价"公允价值"新规生效 → 12/14~15 G20峰会（年末行情分水岭）→ 12/15 "全民AI"服务上线</p>
+</div>
+
+<h2>市场综述 — 半导体拉动的第五日上涨，债市"利率反噬"仍在继续</h2>
+<div class="market">
+<table class="mkt-table">
+<tr><th>资产</th><th style="text-align:right">价格</th><th style="text-align:right">涨跌</th></tr>
+<tr><td>KOSPI<br><span style="font-size:12px;color:var(--sub)">12/2收盘 — 连续五日上涨，盘中破5,400点后获利回吐</span></td><td class="num">5,348.86</td><td class="num up">+1.22%</td></tr>
+<tr><td>KOSDAQ<br><span style="font-size:12px;color:var(--sub)">12/2收盘 — 高开1%后收平</span></td><td class="num">732.20</td><td class="num up">+0.07%</td></tr>
+<tr><td>3年期国债收益率<br><span style="font-size:12px;color:var(--sub)">12/2上午盘中 — 风险偏好回升+外资卖出推高</span></td><td class="num">3.762%</td><td class="num up">+6.9bp</td></tr>
+<tr><td>10年期国债收益率<br><span style="font-size:12px;color:var(--sub)">12/2上午盘中 — 20年期已突破4%</span></td><td class="num">3.941%</td><td class="num up">+8.1bp</td></tr>
+<tr><td>美元/韩元<br><span style="font-size:12px;color:var(--sub)">12/2 15:30基准价（韩联社）— 日元跌至160区间后段，韩元/日元续创新低</span></td><td class="num">1,326.20</td><td class="num up">+0.10</td></tr>
+</table>
+<div class="mkt-note">
+<p><b>KOSPI上涨1.22%至5,348.86，连续第五个交易日收高 — 主角再度是半导体。</b>隔夜美股AI投资情绪回暖，费城半导体指数大涨4.71%（纳指+1.31%），KOSPI以5,383.17高开1.87%，盘中一度突破5,400点。三星电子12个交易日后重回20万韩元，SK海力士盘中触及130万韩元，半导体设备·材料·零部件板块全线走强。外资连续第五日净买入，最近四个交易日累计扫货超6万亿韩元，当日盘中净买入逾1万亿韩元；散户则在反弹的四天里抛售7万亿韩元、反手买入反向ETF — 尾盘机构与散户的抛压令指数回吐5,400点。今年守护韩股的"救援投手"是其他法人（企业法人等），全年净买入80万亿韩元创历史之最。投资者保证金接近90万亿韩元、融资余额持续下降 — "无杠杆的反弹"从资金质量看是积极信号。</p>
+<p><b>债市继续为"高增长·高物价·高利率"的组合定价。</b>11月CPI上涨2.7%，连续三个月处于2%后半区间（加息后首个物价数据）；央行预告"12月核心通胀仍将维持3%左右的高位"，并指出需求侧压力扩大。叠加美债10年期收益率重新站上5%，韩国国债收益率全线跳升 — 3年期3.762%（+6.9bp）、10年期3.941%（+8.1bp），20年期突破4%（均为上午盘中值）。央行还将2026~2028年潜在增长率估计从2.3%上调至2.4%（反映AI景气）— 同样指向"利率更高更久"。韩国投资公社（KIC）则称"美联储一次加息50bp的担忧过度"，为过热情绪降温。</p>
+<p><b>美元/韩元收于1,326.20（+0.10韩元），窄幅整理。</b>美股上涨但美元仍偏强，上行压力犹存；年末分红、奖金与法人税缴纳带来的美元卖盘托住下方，呈"沉重的横盘"。日元跌至160区间后段后，日本当局重申"必要时果断应对"；韩元/日元续创多年新低，对出口价格竞争力与日本相关消费股（旅游·化妆品）构成双向变量。</p>
+</div>
+</div>
+
+<div class="sector">
+  <h4>板块观察 — 半导体设备·材料领涨，电缆·AI数据中心助攻</h4>
+  <p><b>半导体链</b> — 三星电子一度涨3%、SK海力士涨5%，CoAsia等系统半导体概念联动走强。KB证券："11月半导体出口创历史新高 — 景气将延续至2028年"；伯恩斯坦："近期半导体抛售是捡便宜的机会"。<b>电缆·电力设备</b> — 美国BAAJA法案众议院通过，电缆股走强；山一电气北美订单创新高。<b>AI数据中心·制冷</b> — 奥泰克（Otec）获龟尾AI数据中心1,000亿韩元制冷设备订单，涨停。<b>燃料电池</b> — Bloom Energy向SpaceX供货的消息带动Vinatech连日大涨、T&E Korea涨25%。<b>MLCC·基板</b> — "家电手机卖不动，元件价格照涨"（AI改变MLCC市场）— 三星电机等获研报助力（见研报栏）。</p>
+  <h4>弱势 — 博彩股重挫，散户买反向</h4>
+  <p><b>博彩</b> — 乐天观光开发暴跌19%，"中国博彩监管不确定性"；<b>资金分歧</b> — 反弹四天散户净卖7万亿韩元并买入反向ETF，国内股市日均成交额仅为高点的一半以下。比特币在6万美元附近消化"最惨11月"的后遗症。</p>
+</div>
+
+<h2>昨日议题追踪</h2>
+<div class="brief">
+  <div class="brief-item">平准基金10.7万亿开始缴款（昨日★★★）→ <b>投资管理委员长敲定：前国民年金基金运用本部长姜勉旭</b><div class="desc">券商股自低点反弹20% — 但"民间成交额能否恢复"仍是课题；保证金近90万亿、融资余额续降。</div></div>
+  <div class="brief-item">11月出口1,216亿美元创新高（昨日★★★）→ <b>企划财政部次官："韩国有望成为全球第四大出口国 — 第六个'5040俱乐部'"</b><div class="desc">出口景气传导至财政 — 朝野以半导体税收为底，就2027年预算达成一致（议题⑥）。</div></div>
+  <div class="brief-item">摩根士丹利"央行明年加至3.75%"（昨日★★★）→ <b>加息后首个物价数据2.7% — 央行"核心通胀3%左右将持续"</b><div class="desc">支撑紧缩预期的数据次日即至 — 详见议题③。</div></div>
+</div>
+
+<h2>主要议题</h2>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3>重回"20万三星" — 外资扫货6万亿的半导体行情，研报齐唱"调整结束"</h3></div>
+  <p class="summary">KOSPI五连涨的引擎是半导体。承接美股AI股反弹（费半+4.71%），三星电子12个交易日后收复20万韩元，SK海力士盘中触及130万韩元，设备·材料链全线升温。外资最近四个交易日净买入超6万亿韩元，回归态势明确。研究端同步加码 — "三星·海力士调整结束、上涨开始，半导体超级周期延续至2028年"；KB证券称"11月半导体出口创历史新高，AI需求+供给约束下景气至2028年"；伯恩斯坦称"近期抛售是大甩卖式的买入机会"；"美国大型科技公司的AI内存库存只剩十天"的库存论据也在流传。另一边，Hana证券提示：若Anthropic本月被纳入纳斯达克100，恐形成"资金黑洞"级的被动买盘虹吸。</p>
+  <div class="why"><b>要点</b> — 行情性质从"政策资金（平准基金）"向"基本面（内存周期）"推进了一格。外资回归+出口实绩+研报上调三者俱备，但利率（10年期3.94%）与美国就业数据、FOMC仍是关口 — 与估值分母的拔河才是年末行情的本质。</div>
+  <p class="summary">🇨🇳 <b>中国关联</b> — 腾讯、阿里等中国大厂"英伟达预算转向国产芯片"（中国版议题③）为HBM·内存带来"国产加速器需求"这一新变量 — 管制与需求同时在动。</p>
+  <div class="tags"><span class="tag">20万三星</span><span class="tag">外资6万亿</span><span class="tag">费半+4.71%</span></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3>巴菲特逝世 — "投资三星电子获利数亿美元"，两度到访大邱的"奥马哈先知"</h3></div>
+  <p class="summary">沃伦·巴菲特以96岁高龄辞世。其与韩国的渊源被重新梳理 — 伯克希尔曾长期持有浦项制铁，投资三星电子实现数亿美元收益；巴菲特本人曾两次到访韩国，包括2007年考察大邱的TaeguTec工厂。韩国价值投资人悼念称其为"所有韩国价值投资者的老师"；在日本，五大商社投资留下约200亿美元浮盈的"悲观中寻机"案例亦被反复引用。产品层面，韩国上市的"伯克希尔TOP10"等跟踪巴菲特持仓的ETF何去何从受到关注；其子女未继承遗产，而是接手1,600亿美元捐赠的管理权。奥巴马、比尔·盖茨等各界人士相继致哀。</p>
+  <div class="why"><b>要点</b> — "巴菲特指标（市值/GDP）"、现金仓位、"不懂不投"的原则，对身处AI过热争论中的韩国投资者依然是坐标。伯克希尔继任团队如何动用3,000多亿美元现金，是全球价值股与亚洲资产资金面的潜在变量。</div>
+  <p class="summary">🇨🇳 <b>中国关联</b> — 巴菲特一生仅投资两家中国企业：中石油与比亚迪 — 比亚迪发文悼念"17年的信任"（中国版议题①）。</p>
+  <div class="tags"><span class="tag">巴菲特96岁</span><span class="tag">浦项·三星电子</span><span class="tag">两访大邱</span></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★★</span><h3>11月CPI 2.7% — 加息后首个数据依旧"黏性"，央行"核心3%左右将持续"，潜在增长率上调至2.4%</h3></div>
+  <p class="summary">基准利率升至3.25%后的首个物价数据为2.7%，连续第三个月处于2%后半（路透社口径为"7个月最低"的小幅放缓）。关键在结构：央行在物价点检中预计"12月核心通胀将维持在3%左右的高位"，点名需求侧压力扩大；道富（State Street）认为"物价峰值在明年1~2月 — 'K奖金'（超额税收全民分红）会放大需求侧压力"。同日央行将2026~2028年潜在增长率从2.3%上调至2.4%（反映AI景气）。"增长偏强+物价偏黏"的组合是追加紧缩的论据 — "比油价更可怕的是核心通胀，基准利率会到3.75%吗"成为报端标题；商业银行定期存款迈入4%时代，七个月间存款增加100万亿韩元。</p>
+  <div class="why"><b>要点</b> — 昨日摩根士丹利"明年3.75%"的预测，次日就得到数据背书。国债收益率跳升（10年期3.94%）、存款4%、房贷6%的"折现率上行"是本轮行情最确定的逆风 — 利率敏感期将延续至12月FOMC。</div>
+  <div class="tags"><span class="tag">CPI 2.7%</span><span class="tag">核心约3%</span><span class="tag">潜在增长率2.4%</span></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3>"100万亿+α"市场稳定计划延长至明年 — 年内购入公司债·CP 20万亿</h3></div>
+  <p class="summary">金融委宣布将100万亿韩元规模的债券·资金市场稳定计划延长至明年，以备加息周期的年末波动；年内将执行20万亿韩元的公司债·CP购买，并保留"+α"扩容空间。股票端的平准基金也完成治理架构 — 投资管理委员长由前国民年金基金运用本部长姜勉旭出任。另外，国民成长基金旗下政策性基金提前募集7.2万亿韩元，本月起投向尖端产业中小·中坚企业 — "债券（100万亿）·股票（平准基金）·成长资本（国民成长基金）"三条政策资金线在年末同时在岗。</p>
+  <div class="why"><b>要点</b> — 加息之年的年末，公司债续发与CP滚动是最脆弱一环。"加息抗通胀"与"购债托信用"并行，为信用利差走阔时点明了下方缓冲 — 这是紧缩期公司债·金融债投资情绪的基准线。</div>
+  <div class="tags"><span class="tag">100万亿+α</span><span class="tag">年内购债20万亿</span><span class="tag">姜勉旭</span></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3>韩国全面改革电动车补贴·税制 — 以"本土供应链贡献度"应对比亚迪攻势</h3></div>
+  <p class="summary">韩国政府公布电动车补贴与税收抵免制度的全面改革方案（彭博："应对比亚迪等中国厂商攻势"；路透："扶持本土EV与自动驾驶的一揽子计划"）。核心是在补贴核定中强化"国内供应链贡献度" — 电池与零部件的本土采购比重越高越有利。背景清晰："在自家门口也节节败退的国产电动车"的危机感之下，比亚迪正快速蚕食韩国进口EV市场；放宽自动驾驶监管亦纳入方案。中国财新也以"韩国拟改革电动汽车补贴及减税制度，以应对比亚迪等中国公司竞争"作了报道 — 被视为美国IRA式"供应链挂钩补贴"的韩国版。</p>
+  <div class="why"><b>要点</b> — 补贴规则改变为现代汽车·起亚与韩国电池三强构建直接受益结构，同时抵消中国产EV的价格优势。但WTO·通商摩擦隐患与消费者选择权争议随之而来 — 在中国对机器人·稀土实施出口管制的当口，"供应链阵营化"已下沉到消费品。</div>
+  <p class="summary">🇨🇳 <b>中国关联</b> — 同日港股比亚迪大跌7%（中国版议题④）— 中国EV的盈利性调整与韩国的制度防御同步上演。</p>
+  <div class="tags"><span class="tag">补贴改革</span><span class="tag">供应链贡献度</span><span class="tag">牵制比亚迪</span></div>
+</div>
+
+<div class="issue">
+  <div class="issue-head"><span class="stars">★★</span><h3>朝野就2027年预算达成一致 — 靠"半导体税收"削减国债发行</h3></div>
+  <p class="summary">朝野就明年预算案达成一致，进入国会表决程序。彭博概括为"韩国依托芯片景气扩大创纪录预算，同时削减国债发行" — 半导体带来的税收改善使"扩支出+减供给"得以并行。争议焦点未来应对基金以"政府自主调整幅度从30%缩至20%、新设国债偿还依据"折中收场。国民力量党批评超额税收全民分红（'K奖金'）是"需求侧物价压力"，央行与道富亦点到同一处（议题③）— 财政是否会拖住货币政策抗通胀的后腿，争论仍在继续。</p>
+  <div class="why"><b>要点</b> — "削减国债发行"是利率飙升期的供给端缓冲。但推高利率的原因（增长与物价）恰是税收改善的来源，债市收到的是"供给减少、基本面利率上行"的复合信号 — 下一个观察点是明年国债发行计划与WGBI资金流入。</div>
+  <div class="tags"><span class="tag">预算达成</span><span class="tag">减发国债</span><span class="tag">K奖金之争</span></div>
+</div>
+
+<h2>下一步关注</h2>
+<div class="brief">
+  <div class="brief-item">12/5（周六凌晨，韩国时间前后）— <b>美国11月就业报告等数据周</b><div class="desc">10年期美债重上5%之后的下一个催化剂 — 半导体行情的外部变量。</div></div>
+  <div class="brief-item">12/8~9 — <b>FOMC</b><div class="desc">华尔街"再加息"押注升温 — 若与韩国央行3.75%预期同向，成长股折现率双重承压。</div></div>
+  <div class="brief-item">12/9（周三）— <b>上市公司合并定价"市价→公允价值"新规生效</b><div class="desc">外部评估·披露强化 — 中小券商并购重组（简讯）的定价规则改变。</div></div>
+  <div class="brief-item">12/14~15 — <b>G20峰会</b><div class="desc">（"圣诞行情的真正胜负处"）通商与汇率议题压轴的年末最大宏观事件。</div></div>
+  <div class="brief-item">12/15（周二）— <b>全民AI"모두의 AI（大家的AI）"上线</b><div class="desc">国家AI战略的消费者触点 — AI软件·平台主题日历。</div></div>
+</div>
+
+<h2>券商研报 — 行业·个股优先</h2>
+<div class="brief">
+  <div class="brief-item">个股 — 多奥投资证券 · 三星电子（005930）目标价30万韩元<div class="desc">核心逻辑："内存超级周期的利润杠杆高于既有预期" — 同日另有"维持40万韩元目标价"的报告流传 — 多家同日覆盖是关注度集中信号。</div></div>
+  <div class="brief-item">行业 — KB证券 · 半导体："11月出口创历史新高 — AI需求+供给约束，景气至2028年"<div class="desc">核心逻辑："供给追不上需求的结构性短缺 — 价格主导周期的延长" — 今日行情（议题①）的研究支点。</div></div>
+  <div class="brief-item">个股 — IBK投资证券 · PSK控股 新覆盖，目标价25万韩元<div class="desc">核心逻辑："AI先进封装设备受益期开启" — HBM后道工艺链的业绩兑现。</div></div>
+  <div class="brief-item">个股 — SK证券 · 三星电机（009150）目标价下调至135万韩元（评级维持）<div class="desc">核心逻辑："业绩在涨、估值在压缩 — 上调盈利预测的同时估值趋于保守" — 与MLCC价格强势（板块观察）形成温差。</div></div>
+  <div class="brief-item">个股 — Hana证券 · SK电讯（017670）维持目标价14万韩元<div class="desc">核心逻辑："海外资费上调潮中，明年5G资费改革落地则ARPU上行 — 八年来首次提价预期"。</div></div>
+  <div class="brief-item">策略（代表）— 韩华投资证券："KOSPI已过底部 — 12月区间5,000~6,500"<div class="desc">核心逻辑："超跌+政策资金+半导体业绩的三重筑底" — 三星证券则称明年韩股核心是"失去的估值倍数的正常化"。</div></div>
+</div>
+
+<h2>简讯</h2>
+<div class="brief">
+  <div class="brief-item">乐天观光开发暴跌19% — "中国博彩监管不确定性"<div class="desc">有分析指"中国只是整固既有法规，韩国博彩股反应过度" — 确认了依赖中国VIP客源个股的监管敏感度。</div></div>
+  <div class="brief-item">利用未公开并购信息牟利200亿韩元 — 上市公司·PEF高管被查<div class="desc">股价操纵联合应对团实施搜查 — 12/9合并定价新规生效前的并购信息管理警钟。</div></div>
+  <div class="brief-item">OCI向SK Siltron长期供应8,000亿韩元半导体多晶硅<div class="desc">半导体材料本土采购链的大单 — 晶圆扩产周期的佐证。</div></div>
+  <div class="brief-item">三星火灾：外包商遭黑客攻击，18条客户信息泄露<div class="desc">交易所→NH投资证券·韩华生命→三星火灾，金融圈连环黑客事件延续（昨日议题）— 金融监督院紧急扩充应对人力。</div></div>
+  <div class="brief-item">贝莱德将美股上调至"超配" — 七周后的掉头<div class="desc">"科技股调整是机会"；同时提示"若AI投资放缓，降息讨论将重回桌面"。</div></div>
+  <div class="brief-item">SpaceX拟发行402亿美元GPU抵押证券 — "史上最大"<div class="desc">GPU成为抵押品的AI信用市场诞生 — 与Bloom Energy燃料电池受益主题（Vinatech大涨）同脉络。</div></div>
+  <div class="brief-item">韩国散户上月净买入美股7.3万亿韩元 — 年内最大<div class="desc">美股动荡之月反而最大买入 — 与国内成交额腰斩形成对照的资金去向。</div></div>
+</div>
+
+<footer>
+方法论 — 从近24小时（12/1 16:30~12/2 16:30，韩国时间）采集的450篇报道（韩国媒体·央行/金融当局·外媒·研报报道）中按投资相关性精选。KOSPI（5,348.86 +1.22%）·KOSDAQ（732.20 +0.07%）为交易所收盘值，美元/韩元（1,326.20 +0.10）为15:30基准价（韩联社），3年期（3.762% +6.9bp）·10年期（3.941% +8.1bp）国债收益率为12/2上午盘中值 — 当日最终报价收益率在生成时点尚未公布，故采用盘中值并注明口径。付费媒体仅使用标题与公开导语。本日报仅为信息摘要。仅供参考，不构成投资建议。 · <a href="index.html">往期</a> · <a href="../2026-12-02.html">中国·香港版 →</a>
+</footer>
+</div><!-- /lang-zh -->
+
+</div>
+
+<script>
+function toggleLang(){
+  var ko=document.getElementById('lang-ko'), zh=document.getElementById('lang-zh');
+  var showZh=zh.hidden;
+  ko.hidden=showZh; zh.hidden=!showZh;
+  if(history.replaceState){history.replaceState(null,'',showZh?'#zh':location.pathname);}
+  window.scrollTo(0,0);
+}
+if(location.hash==='#zh'){
+  document.getElementById('lang-ko').hidden=true;
+  document.getElementById('lang-zh').hidden=false;
+}
+</script>
+</body>
+</html>
